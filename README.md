@@ -18,6 +18,12 @@ From the repository root:
 php -S localhost:8000
 ```
 
+or:
+
+```bash
+./run-local.sh
+```
+
 Open:
 
 - `http://localhost:8000/index.php`
